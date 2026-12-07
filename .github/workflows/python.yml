@@ -1,13 +1,16 @@
 name: Python CI CD
  
-on: [push]
+on:
+  push:
+    branches:
+      - main
  
 jobs:
   test:
     runs-on: ubuntu-latest
  
     steps:
-      - name: Get Code
+      - name: Checkout
         uses: actions/checkout@v4
  
       - name: Setup Python
@@ -15,8 +18,8 @@ jobs:
         with:
           python-version: '3.12'
  
-      - name: Install Packages
-        run: pip install -r requirements.txt
+      - name: Install pytest
+        run: pip install pytest
  
-      - name: Run Test
-        run: pytest -v
+      - name: Run Testing
+        run: python -m pytest -v
