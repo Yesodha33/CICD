@@ -1,4 +1,8 @@
+<h1 align="center">Welcome to My GitHub</h1>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=Hello+Everyone;Welcome+to+My+Profile;MERN+Stack+Developer;Python+Trainer;DevOps+Engineer&quot; />
+</p>
  
 # Python CI/CD & User Signup Pipeline
 
