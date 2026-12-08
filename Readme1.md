@@ -3,9 +3,10 @@
 A Python project demonstrating automated CI/CD workflows with GitHub Actions, CLI user registration, SQL database integration, and Mermaid architecture diagrams.
 
 ## Tech Stack
-* **Languages:** Python, SQL, Java, C, C++
-* **Frameworks:** Flask, Django
-* **Databases:** MySQL, MongoDB
+* **Frontend:** HTML, CSS, JavaScript, React, Bootstrap, Tailwind CSS
+* **Backend:** Flask, Django, FastAPI, Node.js, Spring Boot
+* **Databases:** MySQL, MongoDB, PostgreSQL, SQLite, Redis
+* **Programming Languages:** C, C++, Java, Python, JavaScript, TypeScript
 * **DevOps:** Git, GitHub Actions
 
 ## Project Architecture
@@ -32,20 +33,34 @@ mindmap
         Frontend
          HTML
          CSS
+         JavaScript
+         React
+         Bootstrap
+         Tailwind CSS
         Backend
          Flask
          Django
+         FastAPI
+         Node.js
+         Spring Boot
         Database
-         Mysql
+         MySQL
          MongoDB
+         PostgreSQL
+         SQLite
+         Redis
         Features
          CRUD
          API
          Authentication
+         CI/CD Pipeline
         Programming Language
-         c
-         c++
-         java
+         C
+         C++
+         Java
+         Python
+         JavaScript
+         TypeScript
 ~~~
 
 ## Quick Start
@@ -73,14 +88,25 @@ CREATE TABLE users (
 INSERT INTO users (name, email) VALUES (%s, %s);
 ~~~
 
-## Sample Student Results
+## Student Results (10 Students)
 
-| Name | Marks | Grade |
-| :--- | :---: | ---: |
-| Anu | 90 | A |
-| Renu | 95 | A+ |
-| Banu | 90 | A |
+| Roll No | Name | Marks | Grade |
+| :--- | :--- | :---: | ---: |
+| 101 | Anu | 90 | A |
+| 102 | Renu | 95 | A+ |
+| 103 | Banu | 90 | A |
+| 104 | Karthik | 88 | B+ |
+| 105 | Divya | 96 | A+ |
+| 106 | Arun | 82 | B |
+| 107 | Priya | 91 | A |
+| 108 | Vignesh | 79 | C+ |
+| 109 | Meera | 94 | A+ |
+| 110 | Sanjay | 85 | B+ |
+
+## Project Preview
+![Project Preview](./b.jpg)
 
 ## Learning Resources
 * [Python Full Course Tutorial (YouTube)](https://youtube.com)
 * [Python Production-Level Coding Practices](https://medium.com)
+* [Google Image Search Changes Article](https://seroundtable.com)
