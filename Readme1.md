@@ -4,6 +4,12 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=25&pause=1000&color=00BFFF&center=true&vCenter=true&width=600&lines=Hello+Everyone;Welcome+to+My+Profile;Python+Trainer;Programmer+Developer;MernStack+Developer;DEVOPS"/>
 
 </p>
+<h2 align="center">GitHub Statistics</h2>
+ 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" />
+</p>
+ 
  
 # Python CI/CD & User Signup Pipeline
 
